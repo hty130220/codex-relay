@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codex-relay"
+version = "0.1.0"
+description = "Hand a task to Codex CLI and get a clean report back."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "hty130220" }]
+keywords = ["codex", "codex-cli", "openai", "cli", "code-review", "developer-tools"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.urls]
+Homepage = "https://130220.top/"
+Repository = "https://github.com/hty130220/codex-relay"
+Issues = "https://github.com/hty130220/codex-relay/issues"
+
+[project.scripts]
+codex-relay = "codex_relay.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["codex_relay*"]
